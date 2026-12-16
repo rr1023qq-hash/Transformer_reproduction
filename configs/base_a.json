@@ -1,0 +1,22 @@
+{
+  "epoch": 20,
+  "batch_size": 64,
+  "d_model": 512,
+  "d_inner_hid": 2048,
+  "d_k": 64,
+  "d_v": 64,
+  "n_head": 8,
+  "n_layers": 6,
+  "n_warmup_steps": 4000,
+  "lr_mul": 1,
+  "seed": 1,
+  "dropout": 0.1,
+  "proj_share_weight": true,
+  "embs_share_weight": false,
+  "scale_emb_or_prj": "emb",
+  "label_smoothing": true,
+  "save_mode": "best",
+  "data_dir": "pytorch_baseline/data/processed",
+  "output_dir": "experiments/logs/base-a-repro",
+  "checkpoint_dir": "pytorch_baseline/models/checkpoints/base-a-repro"
+}

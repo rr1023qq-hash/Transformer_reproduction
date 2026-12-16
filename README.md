@@ -83,7 +83,7 @@ Transformer_reproduction/
 - [x] GitHub仓库建立
 - [x] 项目目录初始化
 - [ ] 原论文精读
-- [ ] PyTorch原代码复现
+- [x] PyTorch 基线复现与团队仓库集成
 - [ ] Encoder模块迁移
 - [ ] Decoder模块迁移
 - [ ] 完整模型集成
@@ -98,3 +98,41 @@ Transformer_reproduction/
 - 完整迁移代码
 - 研究报告
 - 答辩PPT
+
+## 9. PyTorch 基线运行与交接
+
+实验 A 已完成 Multi30k 德语 → 英语训练与评估。已验证的配置、指标与最佳权重指纹见 [实验 A 记录](reports/original_reproduction/pytorch_base_a.md)。模块位置、张量维度与本地材料路径见 [迁入记录](docs/migration_notes/pytorch_baseline.md)。
+
+基线验证环境为 Python 3.10、PyTorch 2.11.0 和 CUDA 12.8。CUDA 机器可先使用对应的 PyTorch CUDA wheel，再安装仓库依赖。在仓库根目录执行命令，路径按仓库根目录解释。
+
+```powershell
+python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+python -m pip install -r requirements.txt
+python -B -m unittest discover -s tests -v
+```
+
+如果当前 checkout 缺少语料，可以从官方固定版本下载并生成默认的双词表处理数据。已有迁入数据的工作区可直接加载 `pytorch_baseline/data/processed/`。
+
+```powershell
+python -m pytorch_baseline.preprocess --download
+```
+
+复用迁入的第 18 轮权重，或核对已保存的旧译文评分。
+
+```powershell
+python -m pytorch_baseline.translate --model pytorch_baseline/models/checkpoints/base-a/model.chkpt --beam-size 4 --max-seq-len 100 --output experiments/results/base-a-repro/pred.tokenized.en.txt
+python -m pytorch_baseline.evaluate --predictions experiments/results/base-a/pred.detok.en.txt --references experiments/results/base-a/ref.en.txt
+```
+
+训练入口接受 JSON 配置，显式命令行参数优先。下面两个训练命令分别使用独立的运行目录和词表配置，适合需要重新训练时使用。
+
+```powershell
+# 按实验 A 的历史双词表配置重新训练。
+python -m pytorch_baseline.train --config configs/base_a.json
+
+# 按团队统一词表接口准备另一个实验。
+python -m pytorch_baseline.preprocess --share-vocab --output-dir pytorch_baseline/data/processed-shared
+python -m pytorch_baseline.train --config configs/base_shared_vocab.json
+```
+
+若要评分新生成的分词译文，可用 `evaluate --tokenized` 走实验 A 的英语去分词规则，需另有 Sacremoses 0.1.1。数据、权重和运行产物通过团队约定的本地目录交付，由 Git 忽略。

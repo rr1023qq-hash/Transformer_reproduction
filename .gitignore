@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PyTorch baseline local artifacts
+/pytorch_baseline/data/*
+!/pytorch_baseline/data/.gitkeep
+/pytorch_baseline/models/checkpoints/
+/experiments/logs/*
+!/experiments/logs/.gitkeep
+/experiments/results/*
+!/experiments/results/.gitkeep
+/experiments/figures/*
+!/experiments/figures/.gitkeep
+/reports/original_reproduction/base-a/
+/reports/original_reproduction/source_snapshot/

@@ -1,0 +1,8 @@
+# PyTorch baseline only. Install the matching PyTorch CUDA build if using a GPU.
+torch==2.11.0
+numpy==2.2.6
+spacy==3.8.21
+tqdm==4.70.1
+sacrebleu==2.6.0
+# Optional for tokenized-prediction evaluation: sacremoses==0.1.1
+# Optional for train.py -use_tb: tensorboard
