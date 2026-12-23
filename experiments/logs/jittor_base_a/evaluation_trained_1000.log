@@ -1,0 +1,144 @@
+2026-12-23T17:38:15+09:00
+name, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227 MiB, 10989 MiB
+python -B -u run_evaluation.py --data-dir <PROJECT>/work/source/pytorch_baseline/data/processed --checkpoint <PROJECT>/outputs/Jittor_full_experiments/jittor_base_a_best.npz --output <PROJECT>/outputs/Jittor_full_experiments/trained_base_a_pred1000.en.txt --device cuda --batch-size 8 --beam-size 4 --max-length 100 --bleu
+[i 1223 17:38:16.688710 64 compiler.py:725] Jittor(2.0.0) src: <JITTOR_GPU_RUNTIME>/jittor-source/python/jittor
+[i 1223 17:38:16.688964 64 compiler.py:726] g++ at <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++(13.4.0)
+[i 1223 17:38:16.689078 64 compiler.py:727] cache_path: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314
+[i 1223 17:38:16.689575 64 __init__.py:1223] Found nvcc(12.8.93) at <JITTOR_GPU_RUNTIME>/cuda-12.8-local/bin/nvcc
+[i 1223 17:38:16.805121 64 __init__.py:1180] Found addr2line(2.42) at /usr/bin/addr2line.
+[i 1223 17:38:16.805486 64 compiler.py:951] cuda key:cu12.8.93_sm_120
+[i 1223 17:38:17.419238 64 init.cc:154] Found device architectures: [120,]
+[i 1223 17:38:17.795934 64 compile_extern.py:474] CUDA found without cuDNN; convolutions and attention use Jittor's built-in kernels. Install `nvidia-cudnn-cu12` / `nvidia-cudnn-cu13` to enable cuDNN.
+[i 1223 17:38:18.395685 64 env_report.py:238] environment set 2 setting(s): cc_path='<JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-l...' from JT_BUILD_CC_PATH, nvcc_path='<JITTOR_GPU_RUNTIME>/cuda-12.8...' from JT_BUILD_NVCC_PATH
+[i 1223 17:38:18.396139 64 device.cc:56] CUDA enabled.
+translated=8/1000 elapsed=64.0s
+translated=16/1000 elapsed=64.8s
+translated=24/1000 elapsed=65.4s
+translated=32/1000 elapsed=65.8s
+translated=40/1000 elapsed=66.3s
+translated=48/1000 elapsed=66.7s
+translated=56/1000 elapsed=70.1s
+translated=64/1000 elapsed=71.8s
+translated=72/1000 elapsed=72.1s
+translated=80/1000 elapsed=72.3s
+translated=88/1000 elapsed=72.5s
+translated=96/1000 elapsed=72.6s
+translated=104/1000 elapsed=73.4s
+translated=112/1000 elapsed=82.5s
+translated=120/1000 elapsed=82.7s
+translated=128/1000 elapsed=82.9s
+translated=136/1000 elapsed=83.1s
+translated=144/1000 elapsed=87.5s
+translated=152/1000 elapsed=87.8s
+translated=160/1000 elapsed=87.9s
+translated=168/1000 elapsed=88.1s
+translated=176/1000 elapsed=93.1s
+translated=184/1000 elapsed=93.3s
+translated=192/1000 elapsed=93.4s
+translated=200/1000 elapsed=93.6s
+translated=208/1000 elapsed=93.7s
+translated=216/1000 elapsed=93.8s
+translated=224/1000 elapsed=94.0s
+translated=232/1000 elapsed=94.2s
+translated=240/1000 elapsed=94.4s
+translated=248/1000 elapsed=94.6s
+translated=256/1000 elapsed=94.8s
+translated=264/1000 elapsed=94.9s
+translated=272/1000 elapsed=95.1s
+translated=280/1000 elapsed=95.2s
+translated=288/1000 elapsed=98.3s
+translated=296/1000 elapsed=98.7s
+translated=304/1000 elapsed=98.8s
+translated=312/1000 elapsed=99.1s
+translated=320/1000 elapsed=99.2s
+translated=328/1000 elapsed=99.3s
+translated=336/1000 elapsed=100.0s
+translated=344/1000 elapsed=100.1s
+translated=352/1000 elapsed=100.3s
+translated=360/1000 elapsed=100.4s
+translated=368/1000 elapsed=100.5s
+translated=376/1000 elapsed=100.7s
+translated=384/1000 elapsed=100.8s
+translated=392/1000 elapsed=100.9s
+translated=400/1000 elapsed=101.3s
+translated=408/1000 elapsed=101.4s
+translated=416/1000 elapsed=101.6s
+translated=424/1000 elapsed=101.7s
+translated=432/1000 elapsed=101.9s
+translated=440/1000 elapsed=102.1s
+translated=448/1000 elapsed=102.2s
+translated=456/1000 elapsed=102.3s
+translated=464/1000 elapsed=102.5s
+translated=472/1000 elapsed=102.6s
+translated=480/1000 elapsed=102.8s
+translated=488/1000 elapsed=102.9s
+translated=496/1000 elapsed=103.0s
+translated=504/1000 elapsed=103.2s
+translated=512/1000 elapsed=103.3s
+translated=520/1000 elapsed=103.5s
+translated=528/1000 elapsed=103.7s
+translated=536/1000 elapsed=103.8s
+translated=544/1000 elapsed=104.0s
+translated=552/1000 elapsed=104.1s
+translated=560/1000 elapsed=104.4s
+translated=568/1000 elapsed=104.5s
+translated=576/1000 elapsed=104.6s
+translated=584/1000 elapsed=104.8s
+translated=592/1000 elapsed=104.9s
+translated=600/1000 elapsed=105.3s
+translated=608/1000 elapsed=105.4s
+translated=616/1000 elapsed=105.5s
+translated=624/1000 elapsed=105.7s
+translated=632/1000 elapsed=105.8s
+translated=640/1000 elapsed=105.9s
+translated=648/1000 elapsed=106.6s
+translated=656/1000 elapsed=107.2s
+translated=664/1000 elapsed=107.9s
+translated=672/1000 elapsed=108.0s
+translated=680/1000 elapsed=108.2s
+translated=688/1000 elapsed=108.3s
+translated=696/1000 elapsed=111.8s
+translated=704/1000 elapsed=112.0s
+translated=712/1000 elapsed=112.1s
+translated=720/1000 elapsed=112.2s
+translated=728/1000 elapsed=112.4s
+translated=736/1000 elapsed=112.5s
+translated=744/1000 elapsed=112.8s
+translated=752/1000 elapsed=113.0s
+translated=760/1000 elapsed=113.1s
+translated=768/1000 elapsed=113.3s
+translated=776/1000 elapsed=113.6s
+translated=784/1000 elapsed=113.7s
+translated=792/1000 elapsed=114.0s
+translated=800/1000 elapsed=114.2s
+translated=808/1000 elapsed=114.9s
+translated=816/1000 elapsed=115.1s
+translated=824/1000 elapsed=115.3s
+translated=832/1000 elapsed=115.5s
+translated=840/1000 elapsed=115.6s
+translated=848/1000 elapsed=116.4s
+translated=856/1000 elapsed=116.5s
+translated=864/1000 elapsed=116.7s
+translated=872/1000 elapsed=117.4s
+translated=880/1000 elapsed=117.6s
+translated=888/1000 elapsed=118.4s
+translated=896/1000 elapsed=118.5s
+translated=904/1000 elapsed=118.7s
+translated=912/1000 elapsed=123.4s
+translated=920/1000 elapsed=123.7s
+translated=928/1000 elapsed=123.8s
+translated=936/1000 elapsed=124.6s
+translated=944/1000 elapsed=124.8s
+translated=952/1000 elapsed=125.0s
+translated=960/1000 elapsed=125.6s
+translated=968/1000 elapsed=125.8s
+translated=976/1000 elapsed=126.0s
+translated=984/1000 elapsed=126.1s
+translated=992/1000 elapsed=126.3s
+translated=1000/1000 elapsed=126.5s
+Translated 1000 samples from test_2016_flickr to <PROJECT>/outputs/Jittor_full_experiments/trained_base_a_pred1000.en.txt
+BLEU = 22.491809 on 1000 samples
+nrefs:1|case:lc|eff:no|tok:13a|smooth:exp|version:2.6.0
+GPU trained-model evaluation completed.
+2026-12-23T17:40:23+09:00

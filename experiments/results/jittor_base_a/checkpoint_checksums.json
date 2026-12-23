@@ -1,0 +1,12 @@
+{
+  "pytorch_base_a_epoch18": {
+    "filename": "model.chkpt",
+    "bytes": 197648711,
+    "sha256": "16bb174cbfbd7d2de3f26bfe07093c33db0c4ce953d304535467960607afe96d"
+  },
+  "jittor_base_a_epoch17": {
+    "filename": "jittor_base_a_best.npz",
+    "bytes": 206962836,
+    "sha256": "f2ee0a117ff4a9f467f003979bb3d02260c466570f64794140ccb5c48cad57c1"
+  }
+}

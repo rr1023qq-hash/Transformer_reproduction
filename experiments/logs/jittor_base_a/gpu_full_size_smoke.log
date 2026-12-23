@@ -1,0 +1,22 @@
+2026-12-23T17:07:07+09:00
+name, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227 MiB, 11028 MiB
+python -B -u run_training.py --data-dir <PROJECT>/work/source/pytorch_baseline/data/processed --device cuda --batch-size 64 --d-model 512 --d-inner 2048 --n-head 8 --n-layers 6 --dropout 0.1 --warmup 4000 --seed 1 --epochs 1 --max-train-batches 3 --max-val-batches 1 --output <JITTOR_GPU_RUNTIME>/full_size_smoke.npz
+[i 1223 17:07:08.389426 84 compiler.py:725] Jittor(2.0.0) src: <JITTOR_GPU_RUNTIME>/jittor-source/python/jittor
+[i 1223 17:07:08.389781 84 compiler.py:726] g++ at <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++(13.4.0)
+[i 1223 17:07:08.390011 84 compiler.py:727] cache_path: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314
+[i 1223 17:07:08.390725 84 __init__.py:1223] Found nvcc(12.8.93) at <JITTOR_GPU_RUNTIME>/cuda-12.8-local/bin/nvcc
+[i 1223 17:07:08.495225 84 __init__.py:1180] Found addr2line(2.42) at /usr/bin/addr2line.
+[i 1223 17:07:08.495676 84 compiler.py:951] cuda key:cu12.8.93_sm_120
+[i 1223 17:07:09.168537 84 init.cc:154] Found device architectures: [120,]
+[i 1223 17:07:09.630771 84 compile_extern.py:474] CUDA found without cuDNN; convolutions and attention use Jittor's built-in kernels. Install `nvidia-cudnn-cu12` / `nvidia-cudnn-cu13` to enable cuDNN.
+[i 1223 17:07:10.205597 84 env_report.py:238] environment set 2 setting(s): cc_path='<JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-l...' from JT_BUILD_CC_PATH, nvcc_path='<JITTOR_GPU_RUNTIME>/cuda-12.8...' from JT_BUILD_NVCC_PATH
+[i 1223 17:07:10.205894 84 device.cc:56] CUDA enabled.
+progress epoch=1 phase=train batches=1 elapsed=151.51s
+phase_complete epoch=1 phase=train batches=3 elapsed=165.13s
+progress epoch=1 phase=validation batches=1 elapsed=29.19s
+phase_complete epoch=1 phase=validation batches=1 elapsed=29.19s
+epoch=1 train_batches=3 train_loss=8.613453 train_accuracy=0.0000% val_batches=1 val_loss=8.614924 val_accuracy=0.0000%
+Best validation checkpoint: <JITTOR_GPU_RUNTIME>/full_size_smoke.npz
+GPU smoke completed.
+2026-12-23T17:10:41+09:00

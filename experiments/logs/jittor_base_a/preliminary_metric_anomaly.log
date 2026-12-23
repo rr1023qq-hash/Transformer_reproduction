@@ -1,0 +1,98 @@
+2026-12-23T17:11:18+09:00
+name, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227 MiB, 11049 MiB
+python -B -u run_training.py --data-dir <PROJECT>/work/source/pytorch_baseline/data/processed --device cuda --batch-size 64 --d-model 512 --d-inner 2048 --n-head 8 --n-layers 6 --dropout 0.1 --warmup 4000 --seed 1 --epochs 20 --output <PROJECT>/outputs/Jittor_full_experiments/jittor_base_a_best.npz
+[i 1223 17:11:18.826593 32 compiler.py:725] Jittor(2.0.0) src: <JITTOR_GPU_RUNTIME>/jittor-source/python/jittor
+[i 1223 17:11:18.826896 32 compiler.py:726] g++ at <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++(13.4.0)
+[i 1223 17:11:18.827002 32 compiler.py:727] cache_path: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314
+[i 1223 17:11:18.827715 32 __init__.py:1223] Found nvcc(12.8.93) at <JITTOR_GPU_RUNTIME>/cuda-12.8-local/bin/nvcc
+[i 1223 17:11:18.919994 32 __init__.py:1180] Found addr2line(2.42) at /usr/bin/addr2line.
+[i 1223 17:11:18.920586 32 compiler.py:951] cuda key:cu12.8.93_sm_120
+[i 1223 17:11:19.561867 32 init.cc:154] Found device architectures: [120,]
+[i 1223 17:11:20.025070 32 compile_extern.py:474] CUDA found without cuDNN; convolutions and attention use Jittor's built-in kernels. Install `nvidia-cudnn-cu12` / `nvidia-cudnn-cu13` to enable cuDNN.
+[i 1223 17:11:20.666548 32 env_report.py:238] environment set 2 setting(s): cc_path='<JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-l...' from JT_BUILD_CC_PATH, nvcc_path='<JITTOR_GPU_RUNTIME>/cuda-12.8...' from JT_BUILD_NVCC_PATH
+[i 1223 17:11:20.667049 32 device.cc:56] CUDA enabled.
+progress epoch=1 phase=train batches=1 elapsed=1.64s
+progress epoch=1 phase=train batches=25 elapsed=49.89s
+progress epoch=1 phase=train batches=50 elapsed=160.89s
+progress epoch=1 phase=train batches=75 elapsed=162.60s
+progress epoch=1 phase=train batches=100 elapsed=164.27s
+progress epoch=1 phase=train batches=125 elapsed=181.62s
+progress epoch=1 phase=train batches=150 elapsed=183.19s
+progress epoch=1 phase=train batches=175 elapsed=199.56s
+progress epoch=1 phase=train batches=200 elapsed=201.17s
+progress epoch=1 phase=train batches=225 elapsed=202.75s
+progress epoch=1 phase=train batches=250 elapsed=204.29s
+progress epoch=1 phase=train batches=275 elapsed=220.83s
+progress epoch=1 phase=train batches=300 elapsed=237.70s
+progress epoch=1 phase=train batches=325 elapsed=239.30s
+progress epoch=1 phase=train batches=350 elapsed=240.85s
+progress epoch=1 phase=train batches=375 elapsed=242.42s
+progress epoch=1 phase=train batches=400 elapsed=244.14s
+progress epoch=1 phase=train batches=425 elapsed=245.88s
+progress epoch=1 phase=train batches=450 elapsed=247.51s
+phase_complete epoch=1 phase=train batches=454 elapsed=256.45s
+progress epoch=1 phase=validation batches=1 elapsed=1.13s
+phase_complete epoch=1 phase=validation batches=16 elapsed=9.25s
+epoch=1 train_batches=454 train_loss=5.954977 train_accuracy=-278157.5561% val_batches=16 val_loss=4.170911 val_accuracy=35.0623%
+progress epoch=2 phase=train batches=1 elapsed=0.05s
+progress epoch=2 phase=train batches=25 elapsed=1.62s
+progress epoch=2 phase=train batches=50 elapsed=3.34s
+progress epoch=2 phase=train batches=75 elapsed=5.44s
+progress epoch=2 phase=train batches=100 elapsed=7.63s
+progress epoch=2 phase=train batches=125 elapsed=9.38s
+progress epoch=2 phase=train batches=150 elapsed=11.65s
+progress epoch=2 phase=train batches=175 elapsed=13.65s
+progress epoch=2 phase=train batches=200 elapsed=15.30s
+progress epoch=2 phase=train batches=225 elapsed=17.64s
+progress epoch=2 phase=train batches=250 elapsed=19.97s
+progress epoch=2 phase=train batches=275 elapsed=21.80s
+progress epoch=2 phase=train batches=300 elapsed=23.58s
+progress epoch=2 phase=train batches=325 elapsed=26.23s
+progress epoch=2 phase=train batches=350 elapsed=28.57s
+progress epoch=2 phase=train batches=375 elapsed=30.42s
+progress epoch=2 phase=train batches=400 elapsed=32.97s
+progress epoch=2 phase=train batches=425 elapsed=35.39s
+progress epoch=2 phase=train batches=450 elapsed=37.30s
+phase_complete epoch=2 phase=train batches=454 elapsed=37.63s
+progress epoch=2 phase=validation batches=1 elapsed=0.03s
+phase_complete epoch=2 phase=validation batches=16 elapsed=1.99s
+epoch=2 train_batches=454 train_loss=4.392280 train_accuracy=39.2588% val_batches=16 val_loss=3.319009 val_accuracy=43.7119%
+progress epoch=3 phase=train batches=1 elapsed=0.06s
+progress epoch=3 phase=train batches=25 elapsed=1.77s
+progress epoch=3 phase=train batches=50 elapsed=4.45s
+progress epoch=3 phase=train batches=75 elapsed=7.11s
+progress epoch=3 phase=train batches=100 elapsed=8.90s
+progress epoch=3 phase=train batches=125 elapsed=10.87s
+progress epoch=3 phase=train batches=150 elapsed=13.97s
+progress epoch=3 phase=train batches=175 elapsed=16.09s
+progress epoch=3 phase=train batches=200 elapsed=18.21s
+progress epoch=3 phase=train batches=225 elapsed=21.20s
+progress epoch=3 phase=train batches=250 elapsed=23.19s
+progress epoch=3 phase=train batches=275 elapsed=24.99s
+progress epoch=3 phase=train batches=300 elapsed=26.89s
+progress epoch=3 phase=train batches=325 elapsed=29.94s
+progress epoch=3 phase=train batches=350 elapsed=32.17s
+progress epoch=3 phase=train batches=375 elapsed=34.26s
+progress epoch=3 phase=train batches=400 elapsed=37.21s
+progress epoch=3 phase=train batches=425 elapsed=39.29s
+progress epoch=3 phase=train batches=450 elapsed=41.10s
+phase_complete epoch=3 phase=train batches=454 elapsed=41.39s
+progress epoch=3 phase=validation batches=1 elapsed=0.03s
+phase_complete epoch=3 phase=validation batches=16 elapsed=0.37s
+epoch=3 train_batches=454 train_loss=3.914963 train_accuracy=246430.7346% val_batches=16 val_loss=2.944174 val_accuracy=47.5623%
+progress epoch=4 phase=train batches=1 elapsed=0.06s
+progress epoch=4 phase=train batches=25 elapsed=1.89s
+Traceback (most recent call last):
+  File "<PROJECT>/work/full_experiments/run_training.py", line 35, in <module>
+    train.main()
+  File "<PROJECT>/work/delivery/target_framework/train.py", line 122, in main
+    train_loss, train_acc, train_steps = run_epoch(model, train_batches, update)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/full_experiments/run_training.py", line 28, in logged_run_epoch
+    metrics = original_run_epoch(model, logged_batches(), update)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/delivery/target_framework/train.py", line 43, in run_epoch
+    correct += int(((predicted == labels) & keep).sum().item())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

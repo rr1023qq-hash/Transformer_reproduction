@@ -1,0 +1,93 @@
+2026-12-23T10:11:55+09:00
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+x86_64-conda-linux-gnu-g++ (conda-forge gcc 13.4.0-20) 13.4.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+name, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227 MiB, 10379 MiB
+[i 1223 10:11:56.714665 56 compiler.py:725] Jittor(2.0.0) src: <JITTOR_GPU_RUNTIME>/jittor-source/python/jittor
+[i 1223 10:11:56.714873 56 compiler.py:726] g++ at <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++(13.4.0)
+[i 1223 10:11:56.714963 56 compiler.py:727] cache_path: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfg6aab35f7
+[i 1223 10:11:56.723559 56 __init__.py:1223] Found nvcc(12.8.93) at <JITTOR_GPU_RUNTIME>/venv/lib/python3.11/site-packages/jittor_nvcc/cu128/bin/nvcc
+[i 1223 10:11:57.073519 56 __init__.py:1180] Found addr2line(2.42) at /usr/bin/addr2line.
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/__init__.py", line 107, in <module>
+    from .build import compiler
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/build/compiler.py", line 943, in <module>
+    cuda_wheel_stack = install_cuda.get_cuda_wheel_stack(v, nvcc_path=nvcc_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/build/utils/install_cuda.py", line 50, in get_cuda_wheel_stack
+    raise cuda_wheel.CudaWheelError(
+jittor_utils.cuda_wheel.CudaWheelError: <JITTOR_GPU_RUNTIME>/venv/lib/python3.11/site-packages/jittor_nvcc/cu128/bin/nvcc is a pip NVIDIA nvcc wheel, so CUDA libraries are taken only from the pip CUDA wheel stack, and those do not resolve: nvidia-cuda-nvrtc-cu12 is not installed. Reinstall with `pip install "jittor[cuda12]"` or `pip install "jittor[cu13]"`.
+2026-12-23T16:59:55+09:00
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+x86_64-conda-linux-gnu-g++ (conda-forge gcc 13.4.0-20) 13.4.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+name, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227 MiB, 11060 MiB
+[i 1223 16:59:56.153815 64 compiler.py:725] Jittor(2.0.0) src: <JITTOR_GPU_RUNTIME>/jittor-source/python/jittor
+[i 1223 16:59:56.154135 64 compiler.py:726] g++ at <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++(13.4.0)
+[i 1223 16:59:56.154252 64 compiler.py:727] cache_path: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314
+[i 1223 16:59:56.161556 64 __init__.py:1223] Found nvcc(12.8.93) at <JITTOR_GPU_RUNTIME>/cuda-12.8-local/bin/nvcc
+[i 1223 16:59:56.257887 64 __init__.py:1180] Found addr2line(2.42) at /usr/bin/addr2line.
+[i 1223 16:59:56.547473 64 compiler.py:951] cuda key:cu12.8.93_sm_120
+[i 1223 16:59:56.586691 64 compiler.py:136] Create cache dir: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314/cu12.8.93_sm_120
+[i 1223 16:59:56.587125 64 compiler.py:136] Create cache dir: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314/cu12.8.93_sm_120/jit
+[i 1223 16:59:56.587323 64 compiler.py:136] Create cache dir: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314/cu12.8.93_sm_120/obj_files
+[i 1223 16:59:56.587491 64 compiler.py:136] Create cache dir: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314/cu12.8.93_sm_120/gen
+[i 1223 16:59:56.587653 64 compiler.py:136] Create cache dir: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314/cu12.8.93_sm_120/tmp
+[i 1223 16:59:56.587972 64 compiler.py:136] Create cache dir: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314/cu12.8.93_sm_120/checkpoints
+[i 1223 17:00:13.993717 12 __init__.py:578] Total mem: 7.59GB, using 2 procs for compiling.
+Compiling cuda backend(6/16) used: 21.490s eta: 35.817s
+Compiling cuda backend(8/16) used: 38.057s eta: 38.057s
+Compiling cuda backend(10/16) used: 60.207s eta: 36.124s
+Compiling cuda backend(13/16) used: 71.441s eta: 16.486s
+Compiling cuda backend(15/16) used: 81.499s eta: 5.433s
+Compiling cuda backend(16/16) used: 84.927s eta: 0.000s
+Compiling jittor_core(11/358) used: 10.002s eta: 315.519s
+Compiling jittor_core(30/358) used: 20.731s eta: 226.661s
+Compiling jittor_core(50/358) used: 31.546s eta: 194.321s
+Compiling jittor_core(61/358) used: 43.339s eta: 211.013s
+Compiling jittor_core(69/358) used: 53.888s eta: 225.703s
+Compiling jittor_core(74/358) used: 66.702s eta: 255.992s
+Compiling jittor_core(80/358) used: 76.905s eta: 267.244s
+Compiling jittor_core(92/358) used: 86.992s eta: 251.521s
+Compiling jittor_core(100/358) used: 97.038s eta: 250.358s
+Compiling jittor_core(118/358) used: 107.397s eta: 218.434s
+Compiling jittor_core(139/358) used: 117.935s eta: 185.811s
+Compiling jittor_core(158/358) used: 128.073s eta: 162.118s
+Compiling jittor_core(181/358) used: 138.655s eta: 135.590s
+Compiling jittor_core(198/358) used: 149.984s eta: 121.199s
+Compiling jittor_core(206/358) used: 160.755s eta: 118.615s
+Compiling jittor_core(223/358) used: 171.287s eta: 103.694s
+Compiling jittor_core(246/358) used: 181.477s eta: 82.624s
+Compiling jittor_core(260/358) used: 192.121s eta: 72.415s
+Compiling jittor_core(275/358) used: 202.456s eta: 61.105s
+Compiling jittor_core(286/358) used: 212.866s eta: 53.589s
+Compiling jittor_core(304/358) used: 223.303s eta: 39.666s
+Compiling jittor_core(321/358) used: 233.330s eta: 26.895s
+Compiling jittor_core(341/358) used: 243.355s eta: 12.132s
+Compiling jittor_core(358/358) used: 252.403s eta: 0.000s
+[i 1223 17:05:52.357703 12 init.cc:154] Found device architectures: [120,]
+[i 1223 17:05:52.374694 12 compiler.py:136] Create cache dir: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314/cu12.8.93_sm_120/cuda
+[i 1223 17:05:52.906722 12 compiler.py:136] Create cache dir: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314/cu12.8.93_sm_120/custom_ops
+Compiling gen_ops_cub_arg_reduce_cub_argsort_cub_cumsum_cub____hash3ccf67(7/7) used: 3.370s eta: 0.000s
+Compiling gen_ops_cublas_acc_matmul_cublas_batched_matmul_cu___hash129466(12/12) used: 7.257s eta: 0.000s
+Compiling gen_ops_curand_random(6/6) used: 3.047s eta: 0.000s
+[i 1223 17:06:07.741589 12 compile_extern.py:474] CUDA found without cuDNN; convolutions and attention use Jittor's built-in kernels. Install `nvidia-cudnn-cu12` / `nvidia-cudnn-cu13` to enable cuDNN.
+[i 1223 17:06:08.286353 12 env_report.py:238] environment set 2 setting(s): cc_path='<JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-l...' from JT_BUILD_CC_PATH, nvcc_path='<JITTOR_GPU_RUNTIME>/cuda-12.8...' from JT_BUILD_NVCC_PATH
+Jittor version: 2.0.0
+has_cuda: True
+[i 1223 17:06:08.286682 12 device.cc:56] CUDA enabled.
+GPU result: 128.4691619873047 grad_shape: [512,512,] use_cuda: 1
+GPU forward and gradient probe passed.

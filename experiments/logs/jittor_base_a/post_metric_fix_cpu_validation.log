@@ -1,0 +1,85 @@
+[38;5;2m[i 1223 17:43:20.760703 88 compiler.py:955] Jittor(1.3.11.0) src: <JITTOR_CPU_RUNTIME>/env/lib/python3.11/site-packages/jittor[m
+[38;5;2m[i 1223 17:43:20.763685 88 compiler.py:956] g++ at <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++(13.4.0)[m
+[38;5;2m[i 1223 17:43:20.763786 88 compiler.py:957] cache_path: <JITTOR_CPU_RUNTIME>/jittor/.cache/jittor/jt1.3.11/g++13.4.0/py3.11.18/Linux-6.18.58.x2f/IntelRCoreTMUlx35/dd97/default[m
+[38;5;2m[i 1223 17:43:20.874045 88 __init__.py:412] Found addr2line(2.42) at /usr/bin/addr2line.[m
+[38;5;2m[i 1223 17:43:21.430933 88 __init__.py:227] Total mem: 7.59GB, using 2 procs for compiling.[m
+[38;5;2m[i 1223 17:43:21.624942 88 jit_compiler.cc:28] Load cc_path: <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++[m
+[38;5;2m[i 1223 17:43:21.624978 88 jit_compiler.cc:31] Load nvcc_path: [m
+{
+  "pytorch": "2.9.1+cpu",
+  "jittor": "1.3.11.0",
+  "checkpoint_epoch": 18,
+  "split": "test_2016_flickr",
+  "examples": 4,
+  "logits_shape": [
+    4,
+    19,
+    4556
+  ],
+  "matching_top1_non_pad": 61,
+  "trainable_parameters": 49187840,
+  "max_absolute_errors_non_pad": {
+    "logits": 3.170967102050781e-05,
+    "encoder_hidden": 1.430511474609375e-06,
+    "decoder_hidden": 3.075599670410156e-05,
+    "encoder_self_attention.1": 9.5367431640625e-07,
+    "encoder_self_attention.2": 7.152557373046875e-06,
+    "encoder_self_attention.3": 1.2159347534179688e-05,
+    "encoder_self_attention.4": 3.039836883544922e-06,
+    "encoder_self_attention.5": 5.811452865600586e-07,
+    "encoder_self_attention.6": 6.034970283508301e-07,
+    "decoder_self_attention.1": 2.86102294921875e-06,
+    "decoder_self_attention.2": 1.4901161193847656e-05,
+    "decoder_self_attention.3": 3.269314765930176e-05,
+    "decoder_self_attention.4": 2.428889274597168e-05,
+    "decoder_self_attention.5": 9.09268856048584e-05,
+    "decoder_self_attention.6": 2.8133392333984375e-05,
+    "decoder_cross_attention.1": 6.705522537231445e-07,
+    "decoder_cross_attention.2": 5.885958671569824e-07,
+    "decoder_cross_attention.3": 4.172325134277344e-07,
+    "decoder_cross_attention.4": 5.438923835754395e-07,
+    "decoder_cross_attention.5": 2.4586915969848633e-07,
+    "decoder_cross_attention.6": 1.7881393432617188e-07
+  },
+  "max_absolute_errors_all_positions": {
+    "logits": 0.00033283233642578125,
+    "encoder_hidden": 1.430511474609375e-06,
+    "decoder_hidden": 0.00018477439880371094,
+    "encoder_self_attention.1": 1.0132789611816406e-06,
+    "encoder_self_attention.2": 7.152557373046875e-06,
+    "encoder_self_attention.3": 1.2159347534179688e-05,
+    "encoder_self_attention.4": 3.039836883544922e-06,
+    "encoder_self_attention.5": 6.705522537231445e-07,
+    "encoder_self_attention.6": 7.152557373046875e-07,
+    "decoder_self_attention.1": 2.86102294921875e-06,
+    "decoder_self_attention.2": 1.5974044799804688e-05,
+    "decoder_self_attention.3": 4.501268267631531e-05,
+    "decoder_self_attention.4": 0.00040584802627563477,
+    "decoder_self_attention.5": 9.09268856048584e-05,
+    "decoder_self_attention.6": 4.953145980834961e-05,
+    "decoder_cross_attention.1": 6.780028343200684e-07,
+    "decoder_cross_attention.2": 5.885958671569824e-07,
+    "decoder_cross_attention.3": 4.3958425521850586e-07,
+    "decoder_cross_attention.4": 5.438923835754395e-07,
+    "decoder_cross_attention.5": 2.5331974029541016e-07,
+    "decoder_cross_attention.6": 1.7881393432617188e-07
+  }
+}
+[38;5;2m[i 1223 17:43:25.651471 36 compiler.py:955] Jittor(1.3.11.0) src: <JITTOR_CPU_RUNTIME>/env/lib/python3.11/site-packages/jittor[m
+[38;5;2m[i 1223 17:43:25.654156 36 compiler.py:956] g++ at <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++(13.4.0)[m
+[38;5;2m[i 1223 17:43:25.654253 36 compiler.py:957] cache_path: <JITTOR_CPU_RUNTIME>/jittor/.cache/jittor/jt1.3.11/g++13.4.0/py3.11.18/Linux-6.18.58.x2f/IntelRCoreTMUlx35/dd97/default[m
+[38;5;2m[i 1223 17:43:25.734706 36 __init__.py:412] Found addr2line(2.42) at /usr/bin/addr2line.[m
+[38;5;2m[i 1223 17:43:26.191368 36 __init__.py:227] Total mem: 7.59GB, using 2 procs for compiling.[m
+[38;5;2m[i 1223 17:43:26.285940 36 jit_compiler.cc:28] Load cc_path: <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++[m
+[38;5;2m[i 1223 17:43:26.286008 36 jit_compiler.cc:31] Load nvcc_path: [m
+test_attention_obeys_mask_including_an_empty_row (test_jittor_transformer.TransformerTests.test_attention_obeys_mask_including_an_empty_row) ... ok
+test_layer_norm_uses_stable_variance (test_jittor_transformer.TransformerTests.test_layer_norm_uses_stable_variance) ... ok
+test_optimizer_step_and_checkpoint_round_trip (test_jittor_transformer.TransformerTests.test_optimizer_step_and_checkpoint_round_trip) ... ok
+test_padding_row_has_a_gradient_only_through_the_tied_projection (test_jittor_transformer.TransformerTests.test_padding_row_has_a_gradient_only_through_the_tied_projection) ... ok
+test_smoothed_loss_matches_formula_and_ignores_pad (test_jittor_transformer.TransformerTests.test_smoothed_loss_matches_formula_and_ignores_pad) ... ok
+test_target_causality_and_source_padding (test_jittor_transformer.TransformerTests.test_target_causality_and_source_padding) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.459s
+
+OK

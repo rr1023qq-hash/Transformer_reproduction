@@ -1,0 +1,123 @@
+2026-12-23T17:18:40+09:00
+name, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227 MiB, 11014 MiB
+python -B -u run_training.py --data-dir <PROJECT>/work/source/pytorch_baseline/data/processed --device cuda --batch-size 64 --d-model 512 --d-inner 2048 --n-head 8 --n-layers 6 --dropout 0.1 --warmup 4000 --seed 1 --epochs 20 --output <PROJECT>/outputs/Jittor_full_experiments/jittor_base_a_best.npz
+[i 1223 17:18:41.661850 96 compiler.py:725] Jittor(2.0.0) src: <JITTOR_GPU_RUNTIME>/jittor-source/python/jittor
+[i 1223 17:18:41.662145 96 compiler.py:726] g++ at <JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-linux-gnu-g++(13.4.0)
+[i 1223 17:18:41.662271 96 compiler.py:727] cache_path: <JITTOR_GPU_RUNTIME>/jit-cache/.cache/jittor/jt2.0/g++13.4.0/py3.11.18/Linux-6.18.58.x70/archdd1f2db0d8/3b521e0221db/default/cfgfb6df314
+[i 1223 17:18:41.662889 96 __init__.py:1223] Found nvcc(12.8.93) at <JITTOR_GPU_RUNTIME>/cuda-12.8-local/bin/nvcc
+[i 1223 17:18:41.764120 96 __init__.py:1180] Found addr2line(2.42) at /usr/bin/addr2line.
+[i 1223 17:18:41.764726 96 compiler.py:951] cuda key:cu12.8.93_sm_120
+[i 1223 17:18:42.312040 96 init.cc:154] Found device architectures: [120,]
+[i 1223 17:18:42.705459 96 compile_extern.py:474] CUDA found without cuDNN; convolutions and attention use Jittor's built-in kernels. Install `nvidia-cudnn-cu12` / `nvidia-cudnn-cu13` to enable cuDNN.
+[i 1223 17:18:43.199839 96 env_report.py:238] environment set 2 setting(s): cc_path='<JITTOR_CPU_RUNTIME>/env/bin/x86_64-conda-l...' from JT_BUILD_CC_PATH, nvcc_path='<JITTOR_GPU_RUNTIME>/cuda-12.8...' from JT_BUILD_NVCC_PATH
+[i 1223 17:18:43.200260 96 device.cc:56] CUDA enabled.
+progress epoch=1 phase=train batches=1 elapsed=6.23s
+progress epoch=1 phase=train batches=25 elapsed=14.18s
+progress epoch=1 phase=train batches=50 elapsed=19.97s
+progress epoch=1 phase=train batches=75 elapsed=21.55s
+progress epoch=1 phase=train batches=100 elapsed=27.83s
+progress epoch=1 phase=train batches=125 elapsed=29.97s
+progress epoch=1 phase=train batches=150 elapsed=31.50s
+progress epoch=1 phase=train batches=175 elapsed=33.65s
+progress epoch=1 phase=train batches=200 elapsed=35.21s
+progress epoch=1 phase=train batches=225 elapsed=37.25s
+progress epoch=1 phase=train batches=250 elapsed=39.08s
+Metric warning: recomputing invalid GPU argmax output on CPU.
+progress epoch=1 phase=train batches=275 elapsed=41.65s
+progress epoch=1 phase=train batches=300 elapsed=44.37s
+Metric warning: recomputing invalid GPU argmax output on CPU.
+progress epoch=1 phase=train batches=325 elapsed=46.19s
+Metric warning: recomputing invalid GPU argmax output on CPU.
+Metric warning: recomputing invalid GPU argmax output on CPU.
+Metric warning: recomputing invalid GPU argmax output on CPU.
+progress epoch=1 phase=train batches=350 elapsed=48.07s
+Metric warning: recomputing invalid GPU argmax output on CPU.
+progress epoch=1 phase=train batches=375 elapsed=50.69s
+progress epoch=1 phase=train batches=400 elapsed=52.80s
+progress epoch=1 phase=train batches=425 elapsed=54.66s
+Metric warning: recomputing invalid GPU argmax output on CPU.
+Metric warning: recomputing invalid GPU argmax output on CPU.
+progress epoch=1 phase=train batches=450 elapsed=57.19s
+phase_complete epoch=1 phase=train batches=454 elapsed=57.76s
+progress epoch=1 phase=validation batches=1 elapsed=1.08s
+phase_complete epoch=1 phase=validation batches=16 elapsed=9.53s
+epoch=1 train_batches=454 train_loss=5.968917 train_accuracy=21.6269% val_batches=16 val_loss=4.161561 val_accuracy=34.7507%
+progress epoch=2 phase=train batches=1 elapsed=0.07s
+Metric warning: recomputing invalid GPU argmax output on CPU.
+progress epoch=2 phase=train batches=25 elapsed=1.80s
+progress epoch=2 phase=train batches=50 elapsed=3.76s
+progress epoch=2 phase=train batches=75 elapsed=6.62s
+Metric warning: recomputing invalid GPU argmax output on CPU.
+progress epoch=2 phase=train batches=100 elapsed=8.56s
+progress epoch=2 phase=train batches=125 elapsed=10.60s
+Traceback (most recent call last):
+  File "<PROJECT>/work/full_experiments/run_training.py", line 35, in <module>
+    train.main()
+  File "<PROJECT>/work/delivery/target_framework/train.py", line 131, in main
+    train_loss, train_acc, train_steps = run_epoch(model, train_batches, update)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/full_experiments/run_training.py", line 28, in logged_run_epoch
+    metrics = original_run_epoch(model, logged_batches(), update)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/delivery/target_framework/train.py", line 43, in run_epoch
+    logits = model(source, target[:, :-1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 461, in __call__
+    res = self._dispatch_call(*args, **kw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 477, in _dispatch_call
+    return self.execute(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/delivery/target_framework/transformer.py", line 157, in execute
+    (output,) = self.decoder(trg_seq, trg_mask, memory, src_mask)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 423, in __call__
+    res = self._dispatch_call(*args, **kw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 477, in _dispatch_call
+    return self.execute(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/delivery/target_framework/transformer.py", line 98, in execute
+    output, self_weights, cross_weights = layer(output, enc_output, trg_mask, src_mask)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 423, in __call__
+    res = self._dispatch_call(*args, **kw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 477, in _dispatch_call
+    return self.execute(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/delivery/target_framework/models/layers.py", line 31, in execute
+    return self.pos_ffn(output), self_weights, cross_weights
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 423, in __call__
+    res = self._dispatch_call(*args, **kw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 477, in _dispatch_call
+    return self.execute(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/delivery/target_framework/models/sublayers.py", line 66, in execute
+    hidden = self.w_2(nn.relu(self.w_1(x)))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 423, in __call__
+    res = self._dispatch_call(*args, **kw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_core/module.py", line 477, in _dispatch_call
+    return self.execute(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/nn/modules/linear.py", line 30, in execute
+    return linear(x, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/nn/functional/linear.py", line 48, in linear
+    return _unpacked_linear(x, weight, bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/nn/functional/linear.py", line 86, in _unpacked_linear
+    select_kernel("linear_bias_accumulator", x, weight, bias) if bias is not None else None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/python/jittor/_runtime/dispatch.py", line 433, in select_kernel
+    return native(op, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<JITTOR_GPU_RUNTIME>/jittor-source/backends/cuda/kernels/cublas/lt_linear_cuda.py", line 895, in _supports_bias_accumulator
+    def _supports_bias_accumulator(x, weight, bias):
+    
+KeyboardInterrupt
