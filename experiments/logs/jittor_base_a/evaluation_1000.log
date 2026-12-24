@@ -1,0 +1,139 @@
+python -B -u <PROJECT>/work\full_experiments\run_evaluation.py --data-dir <PROJECT>/work\source\pytorch_baseline\data\processed --checkpoint <PROJECT>/work\verification\base-a-converted.npz --output <PROJECT>/outputs\Jittor_full_experiments\converted_base_a_pred1000.en.txt --device cpu --batch-size 8 --bleu
+[i 1223 09:41:36.122000 08 compiler.py:956] Jittor(1.3.8.5) src: <PROJECT>/work\runtime\venv\lib\site-packages\jittor
+[i 1223 09:41:36.242000 08 compiler.py:957] cl at <PROJECT>/work\runtime\jittor-home\.cache\jittor\msvc\VC\_\_\_\_\_\bin\cl.exe(19.29.30133)
+[i 1223 09:41:36.242000 08 compiler.py:958] cache_path: <PROJECT>/work\runtime\jittor-home\.cache\jittor\jt1.3.8\cl\py3.11.16\Windows-10-10.x50\IntelRCoreTMUlx35\default
+[i 1223 09:41:38.978000 08 __init__.py:411] Found gdb(16.3) at D:\mingw\ucrt64\bin\gdb.EXE.
+[i 1223 09:41:39.209000 08 __init__.py:411] Found addr2line(2.45) at D:\mingw\ucrt64\bin\addr2line.EXE.
+[i 1223 09:41:39.220000 08 __init__.py:227] Total mem: 15.67GB, using 5 procs for compiling.
+[i 1223 09:41:45.638000 08 jit_compiler.cc:28] Load cc_path: <PROJECT>/work\runtime\jittor-home\.cache\jittor\msvc\VC\_\_\_\_\_\bin\cl.exe
+
+Compiling Operators(45/45) used: 4.14s eta:    0s 
+translated=8/1000 elapsed=36.7s
+translated=16/1000 elapsed=46.6s
+translated=24/1000 elapsed=53.5s
+translated=32/1000 elapsed=62.5s
+translated=40/1000 elapsed=70.5s
+translated=48/1000 elapsed=81.4s
+translated=56/1000 elapsed=92.2s
+translated=64/1000 elapsed=99.9s
+translated=72/1000 elapsed=112.3s
+translated=80/1000 elapsed=124.9s
+translated=88/1000 elapsed=131.1s
+translated=96/1000 elapsed=137.9s
+translated=104/1000 elapsed=145.7s
+translated=112/1000 elapsed=153.8s
+translated=120/1000 elapsed=165.8s
+translated=128/1000 elapsed=170.8s
+translated=136/1000 elapsed=177.4s
+translated=144/1000 elapsed=183.6s
+translated=152/1000 elapsed=190.0s
+translated=160/1000 elapsed=195.5s
+translated=168/1000 elapsed=207.5s
+translated=176/1000 elapsed=216.0s
+translated=184/1000 elapsed=221.9s
+translated=192/1000 elapsed=304.3s
+translated=200/1000 elapsed=312.2s
+translated=208/1000 elapsed=317.3s
+translated=216/1000 elapsed=322.4s
+translated=224/1000 elapsed=331.1s
+translated=232/1000 elapsed=423.0s
+translated=240/1000 elapsed=428.5s
+translated=248/1000 elapsed=517.5s
+translated=256/1000 elapsed=525.2s
+translated=264/1000 elapsed=539.8s
+translated=272/1000 elapsed=552.4s
+translated=280/1000 elapsed=565.3s
+translated=288/1000 elapsed=574.9s
+translated=296/1000 elapsed=580.8s
+translated=304/1000 elapsed=587.6s
+translated=312/1000 elapsed=595.0s
+translated=320/1000 elapsed=678.2s
+translated=328/1000 elapsed=685.6s
+translated=336/1000 elapsed=696.4s
+translated=344/1000 elapsed=702.3s
+translated=352/1000 elapsed=708.9s
+translated=360/1000 elapsed=715.1s
+translated=368/1000 elapsed=720.6s
+translated=376/1000 elapsed=726.9s
+translated=384/1000 elapsed=814.9s
+translated=392/1000 elapsed=821.5s
+translated=400/1000 elapsed=828.2s
+translated=408/1000 elapsed=836.6s
+translated=416/1000 elapsed=844.8s
+translated=424/1000 elapsed=852.1s
+translated=432/1000 elapsed=861.0s
+translated=440/1000 elapsed=870.0s
+translated=448/1000 elapsed=875.2s
+translated=456/1000 elapsed=880.5s
+translated=464/1000 elapsed=887.7s
+translated=472/1000 elapsed=896.3s
+translated=480/1000 elapsed=902.1s
+translated=488/1000 elapsed=907.6s
+translated=496/1000 elapsed=913.2s
+translated=504/1000 elapsed=919.8s
+translated=512/1000 elapsed=929.0s
+translated=520/1000 elapsed=934.4s
+translated=528/1000 elapsed=941.5s
+translated=536/1000 elapsed=1034.9s
+translated=544/1000 elapsed=1044.8s
+translated=552/1000 elapsed=1050.3s
+translated=560/1000 elapsed=1055.9s
+translated=568/1000 elapsed=1062.8s
+translated=576/1000 elapsed=1066.7s
+translated=584/1000 elapsed=1071.0s
+translated=592/1000 elapsed=1079.1s
+translated=600/1000 elapsed=1088.2s
+translated=608/1000 elapsed=1095.9s
+translated=616/1000 elapsed=1103.7s
+translated=624/1000 elapsed=1111.2s
+translated=632/1000 elapsed=1122.0s
+translated=640/1000 elapsed=1131.1s
+translated=648/1000 elapsed=1150.0s
+translated=656/1000 elapsed=1160.0s
+translated=664/1000 elapsed=1168.4s
+translated=672/1000 elapsed=1255.5s
+translated=680/1000 elapsed=1264.0s
+translated=688/1000 elapsed=1359.7s
+translated=696/1000 elapsed=1450.2s
+translated=704/1000 elapsed=1462.3s
+translated=712/1000 elapsed=1469.6s
+translated=720/1000 elapsed=1476.6s
+translated=728/1000 elapsed=1486.5s
+translated=736/1000 elapsed=1495.1s
+translated=744/1000 elapsed=1510.5s
+translated=752/1000 elapsed=1521.1s
+translated=760/1000 elapsed=1529.4s
+translated=768/1000 elapsed=1669.6s
+translated=776/1000 elapsed=1679.1s
+translated=784/1000 elapsed=1692.2s
+translated=792/1000 elapsed=1867.0s
+translated=800/1000 elapsed=1873.8s
+translated=808/1000 elapsed=1887.3s
+translated=816/1000 elapsed=1905.3s
+translated=824/1000 elapsed=1911.5s
+translated=832/1000 elapsed=1922.9s
+translated=840/1000 elapsed=1928.2s
+translated=848/1000 elapsed=1933.8s
+translated=856/1000 elapsed=1941.8s
+translated=864/1000 elapsed=1947.7s
+translated=872/1000 elapsed=1956.3s
+translated=880/1000 elapsed=1965.7s
+translated=888/1000 elapsed=2086.9s
+translated=896/1000 elapsed=2112.2s
+translated=904/1000 elapsed=2127.9s
+translated=912/1000 elapsed=2219.0s
+translated=920/1000 elapsed=2418.4s
+translated=928/1000 elapsed=2432.3s
+translated=936/1000 elapsed=2607.0s
+translated=944/1000 elapsed=2617.5s
+translated=952/1000 elapsed=2631.6s
+translated=960/1000 elapsed=2659.1s
+translated=968/1000 elapsed=2692.0s
+translated=976/1000 elapsed=2711.9s
+translated=984/1000 elapsed=2733.8s
+translated=992/1000 elapsed=2757.1s
+translated=1000/1000 elapsed=2777.0s
+Translated 1000 samples from test_2016_flickr to <PROJECT>/outputs\Jittor_full_experiments\converted_base_a_pred1000.en.txt
+BLEU = 20.125638 on 1000 samples
+nrefs:1|case:lc|eff:no|tok:13a|smooth:exp|version:2.6.0
+Exit code: 0

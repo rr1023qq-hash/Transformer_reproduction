@@ -1,0 +1,14 @@
+{
+  "split": "test_2016_flickr",
+  "examples": 1000,
+  "checkpoint": "Base-A epoch 18 (converted original PyTorch weights)",
+  "jittor": "1.3.8.5",
+  "device": "CPU (Windows)",
+  "bleu": 20.125638,
+  "pytorch_baseline_bleu": 20.125638,
+  "exact_tokenized_translation_matches": 1000,
+  "elapsed_seconds": 2777.0,
+  "beam_size": 4,
+  "max_length": 100,
+  "exit_code": 0
+}

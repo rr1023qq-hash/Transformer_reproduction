@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "dataset": "Multi30k Task 1",
+  "direction": "de-en",
+  "official_commit": "2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e",
+  "official_archive_url": "https://codeload.github.com/multi30k/dataset/zip/2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e",
+  "raw_files": {
+    "train.de.gz": {
+      "official_url": "https://raw.githubusercontent.com/multi30k/dataset/2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/train.de.gz",
+      "official_archive_member": "dataset-2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/train.de.gz",
+      "acquisition": "existing_file",
+      "sha256": "726e39b2fa9eb9ffb6dc763fb35a179f80fae06ffc5d28b6ace5faa883de28a6",
+      "bytes": 637044
+    },
+    "train.en.gz": {
+      "official_url": "https://raw.githubusercontent.com/multi30k/dataset/2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/train.en.gz",
+      "official_archive_member": "dataset-2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/train.en.gz",
+      "acquisition": "existing_file",
+      "sha256": "d79cfa999dd4c51d2cb42499b6796d5a882c3a8a961923c25a898c90f8bbd56f",
+      "bytes": 568929
+    },
+    "val.de.gz": {
+      "official_url": "https://raw.githubusercontent.com/multi30k/dataset/2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/val.de.gz",
+      "official_archive_member": "dataset-2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/val.de.gz",
+      "acquisition": "existing_file",
+      "sha256": "f0cba2f995189cf5770f29a8a9a537a3ad3f51657ad873405082ff6863a5e75a",
+      "bytes": 24681
+    },
+    "val.en.gz": {
+      "official_url": "https://raw.githubusercontent.com/multi30k/dataset/2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/val.en.gz",
+      "official_archive_member": "dataset-2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/val.en.gz",
+      "acquisition": "existing_file",
+      "sha256": "14f7d25ddd868909a9213e361768460edcacdd6ab9d1e77b92560dc10c10dc28",
+      "bytes": 21650
+    },
+    "test_2016_flickr.de.gz": {
+      "official_url": "https://raw.githubusercontent.com/multi30k/dataset/2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/test_2016_flickr.de.gz",
+      "official_archive_member": "dataset-2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/test_2016_flickr.de.gz",
+      "acquisition": "existing_file",
+      "sha256": "9204244e408ccb38d2a55cfcd344df15005fc42a07a6e55ca6c52b6ababb8cc8",
+      "bytes": 22890
+    },
+    "test_2016_flickr.en.gz": {
+      "official_url": "https://raw.githubusercontent.com/multi30k/dataset/2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/test_2016_flickr.en.gz",
+      "official_archive_member": "dataset-2cc0f2d7c615b60e07e2d51bb5edc004444d7e0e/data/task1/raw/test_2016_flickr.en.gz",
+      "acquisition": "existing_file",
+      "sha256": "611d361c6334bc7246101d48097c13cf5c4413c5befc793cc629934359d532d9",
+      "bytes": 21077
+    }
+  },
+  "splits": {
+    "train": {
+      "raw_rows": 29000,
+      "kept": 29000,
+      "empty": 0,
+      "too_long": 0
+    },
+    "val": {
+      "raw_rows": 1014,
+      "kept": 1014,
+      "empty": 0,
+      "too_long": 0
+    },
+    "test_2016_flickr": {
+      "raw_rows": 1000,
+      "kept": 1000,
+      "empty": 0,
+      "too_long": 0
+    }
+  },
+  "spacy_version": "3.8.21",
+  "tokenizers": {
+    "de": {
+      "name": "spacy.blank(de)",
+      "version": "3.8.21"
+    },
+    "en": {
+      "name": "spacy.blank(en)",
+      "version": "3.8.21"
+    }
+  },
+  "settings": {
+    "max_tokens_before_bos_eos": 100,
+    "min_frequency": 3,
+    "keep_case": false,
+    "share_vocab": false
+  },
+  "vocab_sizes": {
+    "src": 5374,
+    "trg": 4556
+  },
+  "vocab_sha256": "b7e9a9510315e5be77621b50c884e4f7a02c3d466818122405130130a97703e4",
+  "special_token_ids": {
+    "<blank>": 0,
+    "<unk>": 1,
+    "<s>": 2,
+    "</s>": 3
+  },
+  "processed_files": {
+    "vocab.json": "30ed844715cb0fdd8715e7d414edc60b5047f3a88afb2ac51abb3ad43dce6e7a",
+    "train.jsonl": "9657ee300ecce67ecb22fe03d065ac5fcd9a44e2767ddc7d3ac40a9a5e5f289b",
+    "val.jsonl": "877e04ce646226b2520caabf81eed527dc18fab0510339b6dafea429e7488807",
+    "test_2016_flickr.jsonl": "92b80d4a7ec2a06fe2e86234f6c4f76b45ab7999d4f7360f14297abf307fc94c"
+  }
+}
