@@ -1,0 +1,96 @@
+{
+  "split": "test_2016_flickr",
+  "selection": "从前后各 500 条中各选 5 条，覆盖通过和常见错误，供定性说明，不估计错误比例。",
+  "examples": [
+    {
+      "line": 64,
+      "category": "伴随动作遗漏",
+      "assessment": "部分正确",
+      "source_de": "Ein Mann sitzt auf einer Bank während er seinen Hund hält und aufs Wasser blickt.",
+      "prediction_en": "a man sits on a bench looking at the water.",
+      "reference_en": "A man sits on a bench holding his dog and looking at the water.",
+      "analysis": "保留了坐长椅与看水两个动作，漏掉了原文的抱狗动作。"
+    },
+    {
+      "line": 127,
+      "category": "实体与关系保留",
+      "assessment": "成功",
+      "source_de": "Die Frau im blauen Shirt hält ein Baby.",
+      "prediction_en": "the woman in the blue shirt is holding a baby.",
+      "reference_en": "The woman with the blue shirt is holding a baby.",
+      "analysis": "保留了女性、蓝色上衣和抱婴儿三个要点。机器用 in，参考用 with，两种介词表达在这里等义。"
+    },
+    {
+      "line": 253,
+      "category": "重复与时间遗漏",
+      "assessment": "部分正确",
+      "source_de": "Eine Menschenmenge auf einer geschäftigen Straße bei Tag.",
+      "prediction_en": "a crowd of people in a busy street on the street.",
+      "reference_en": "A crowd on a busy daytime street.",
+      "analysis": "保留了拥挤街道这个场景，但重复表达了街道，未译出 bei Tag 所指的白天。"
+    },
+    {
+      "line": 397,
+      "category": "主体替换",
+      "assessment": "失败",
+      "source_de": "Ein Reh springt über einen Zaun.",
+      "prediction_en": "a male gymnast jumps over a fence.",
+      "reference_en": "A deer jumps a fence.",
+      "analysis": "保留了跳过围栏的动作，却把鹿换成男性体操选手。德语 reh 和英语 deer 都在词表中，这一例不能归因于词表外。"
+    },
+    {
+      "line": 415,
+      "category": "同义句式",
+      "assessment": "成功",
+      "source_de": "Ein Mann in einem orangefarbenen Shirt spielt Tennis.",
+      "prediction_en": "a man in an orange shirt is playing tennis.",
+      "reference_en": "There is a man in an orange shirt playing tennis.",
+      "analysis": "人物、橙色上衣与网球活动均正确。参考采用存在句，机器采用直接陈述。"
+    },
+    {
+      "line": 798,
+      "category": "释义正确",
+      "assessment": "成功",
+      "source_de": "Radfahrer auf der Straße, alle tragen Helme.",
+      "prediction_en": "bikers on the street wearing helmets.",
+      "reference_en": "People are riding bicycles in the street, and they are all wearing helmets.",
+      "analysis": "将 Radfahrer 概括为 bikers，保留街道、骑车者和戴头盔的信息。句式虽比参考简短，仍传达了原意。"
+    },
+    {
+      "line": 856,
+      "category": "术语与动作保留",
+      "assessment": "成功",
+      "source_de": "Ein Mann in einem Laborkittel blickt durch ein Mikroskop.",
+      "prediction_en": "a man in a lab coat is looking through a microscope.",
+      "reference_en": "A man in a lab coat is looking through a microscope.",
+      "analysis": "lab coat 和 microscope 对应实验服与显微镜，动作方向也保留。除大小写外与参考一致。"
+    },
+    {
+      "line": 905,
+      "category": "生成重复与事件替换",
+      "assessment": "失败",
+      "source_de": "Die # 8 von Iowa State streckt den Arm in Richtung eines Spielers der Texas AM beim Versuch, ihn zu tackeln.",
+      "prediction_en": "the football player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player's player is holding the ball for the <unk>.",
+      "reference_en": "# 8 for Iowa State stiff arms a Texas AM player attempting to tackle him.",
+      "analysis": "多次生成 player's，未译出球员编号、队名和伸臂阻挡的动作，还补入了原文未提及的持球。"
+    },
+    {
+      "line": 962,
+      "category": "属性绑定颠倒",
+      "assessment": "失败",
+      "source_de": "Eine Frau in einem blauen Shirt und weißen Shorts spielt Tennis.",
+      "prediction_en": "a woman in a white shirt and blue shorts is playing tennis.",
+      "reference_en": "A woman in a blue shirt and white shorts playing tennis.",
+      "analysis": "人物和打网球均正确，但原文是蓝色上衣、白色短裤，机器把两个颜色绑定到相反的衣物。"
+    },
+    {
+      "line": 964,
+      "category": "物体错译与地点遗漏",
+      "assessment": "失败",
+      "source_de": "Ein Mann trägt eine große Ladung von Metallstäben auf seiner Schulter durch ein Holzlager.",
+      "prediction_en": "a man carries a large bag on his shoulders.",
+      "reference_en": "A man is carrying a large load of metal beams on his shoulder through a lumberyard.",
+      "analysis": "将金属杆错译为包，也漏掉木材场。Metallstäben 和 Holzlager 对应的低频词在源词表外，构成这一例可核实的输入信息损失。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "state": "completed",
+  "pid": 31612,
+  "run_id": "base-a",
+  "started_at_utc": "2026-12-16T04:47:24.891716+00:00",
+  "finished_at_utc": "2026-12-16T05:07:03.614785+00:00",
+  "total_wall_seconds": 1178.7074725999846,
+  "epochs": 20,
+  "optimizer_steps": 9080,
+  "trainable_parameters": 49187840,
+  "best_epoch": 18,
+  "best_val_loss": 2.2444955165366385,
+  "checkpoint_sha256": "16bb174cbfbd7d2de3f26bfe07093c33db0c4ce953d304535467960607afe96d"
+}
